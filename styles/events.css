@@ -1,0 +1,137 @@
+.event {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  box-sizing: border-box;
+  width: auto;
+  background-color: yellowgreen;
+  height: fit-content;
+  padding: 10px 10px;
+}
+.event div {
+  flex: 1;
+}
+.event-img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  padding: 30px;
+}
+.event-img img {
+  width: 100%;
+  border-radius: 15px;
+  min-width: 300px;
+}
+.event-word {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+.event .a {
+  font-family: none;
+  font-size: 30px;
+  max-width: 200px;
+  width: 100%;
+  border-bottom:1px solid black;
+}
+.event .p {
+  width: 300px ;
+  font-size: 14px;
+}
+.event .but {
+  padding: 6px 4px;
+  flex: 0;
+}
+.event button {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 8px 12px;
+  margin-left: -40px;
+  font-size: 16px;
+}
+.event button:hover {
+  background-color: brown;
+  font-size: bold;
+  color: white;
+  font-size: 14px;
+  border: none;
+}
+.event button:active {
+  background-color: brown;
+  color: white;
+  border: none;
+  font-size: 16px;
+}
+
+
+@media (min-width: 850px) {
+  .event {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  box-sizing: border-box;
+  width: auto;
+  background-color: yellowgreen;
+  height: fit-content;
+  padding: 10px 10px 10px 20px;
+}
+.event div {
+  flex: 1;
+}
+.event-img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  padding: 30px;
+}
+.event-img img {
+  width: 100%;
+  border-radius: 20px;
+}
+.event-word {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+.event .a {
+  font-family: none;
+  font-size: 38px;
+  max-width: 250px;
+  width: 100%;
+  border-bottom:1px solid black;
+}
+.event .p {
+  width: 300px ;
+  font-size: 14px;
+}
+.event .but {
+  padding: 6px 4px;
+  flex: 0;
+}
+.event button {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 8px 12px;
+  margin-left: -40px;
+  font-size: 16px;
+}
+.event button:hover {
+  background-color: brown;
+  font-size: bold;
+  color: white;
+  font-size: 14px;
+  border: none;
+}
+.event button:active {
+  background-color: brown;
+  color: white;
+  border: none;
+  font-size: 16px;
+}
+}

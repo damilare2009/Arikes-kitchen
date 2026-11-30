@@ -1,0 +1,385 @@
+.header {
+  display: flex;
+  flex-direction: row;
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 70px;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+  background-color: rgb(255, 255, 255, 0.2);
+  backdrop-filter: blur(20px);
+}
+.button-tool {
+  width: 0px;
+  height: 0px;
+  font-size: 0px;
+}
+.logo-header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: middle;
+  justify-content: middle;
+  padding-left: 6px;
+  height: 70px;
+  position: relative;
+  top: 0;
+  padding-right: 10px;
+  left: 0px;
+  padding-left: 12px; 
+}
+.ham img {
+  width: 0px;
+}
+.logo-img {
+  width: 60px;
+}
+
+
+.buttons {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  height: 45px;
+  width: 310px;
+  justify-content: center;
+  border-radius: 6px 0px 0px 6px ;
+  padding-right: 9px;
+  margin-bottom: -24px;
+}
+
+
+.buttons a {
+  border: none;
+  font-size: 15px;
+  transition: 0.15s;
+  font-weight: bold;
+  color: black;
+  position: relative;
+  margin-left: 8px;
+  text-align: center;
+  margin-right: 10px;
+  padding-left: 2px;
+  padding-right: 2px;
+  margin-bottom: -10px;
+}
+
+.buttons a:hover {
+  box-shadow: none;
+  color: brown;
+  font-weight: bold;
+  transform: translateY(-3px);
+}
+
+.buttons a:active::after {
+  width: 100%;
+}
+.buttons a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  height: 3px;
+  background: brown;
+  transition: width 0.3s ease;
+}
+.logo-header p {
+  margin-left: 0;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: -7px;
+}
+
+@media (min-width: 1000px) {
+  .header {
+  display: flex;
+  flex-direction: row;
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 90px;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+  background-color: rgb(255, 255, 255, 0.2);
+  backdrop-filter: blur(20px);
+}
+.button-tool {
+  width: 0px;
+  height: 0px;
+  font-size: 0px;
+}
+.logo-header p {
+  margin-left: 0;
+  font-size: 25px;
+  font-weight: bold;
+}
+.logo-img {
+  width: 80px;
+}
+.buttons {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  height: 50px;
+  width: 400px;
+  justify-content: center;
+  margin-bottom: -30px;
+}
+.buttons a {
+  border: none;
+  border-radius: 6px;
+  font-size: 20px;
+  transition: 0.15s;
+  font-weight: bold;
+  color: black;
+  position: relative;
+  margin-left: 12px;
+  text-align: center;
+  margin-right: 10px;
+  margin-bottom: -10px;
+}
+.buttons a:hover {
+  box-shadow: none;
+  color: brown;
+  font-weight: bold;
+  transform: translateY(-3px);
+}
+
+.buttons a:active::after {
+  width: 100%;
+}
+.buttons a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  height: 3px;
+  background: brown;
+  transition: width 0.3s ease;
+}
+.logo-header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: middle;
+  padding-left: 7px;
+  height: 90px;
+  position: relative;
+  top: 0;
+  padding-right: 10px;
+  left: 0px;  
+  padding-left: 11px;
+}
+
+}
+@media (max-width: 600px) {
+  .header {
+  display: flex;
+  flex-direction: row;
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 50px;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+  background-color: rgb(255, 255, 255, 0.2);
+  backdrop-filter: blur(20px);
+}
+.button-tool {
+  width: 0px;
+  height: 0px;
+  font-size: 0px;
+}
+.logo-header p {
+  margin-left: 0;
+  font-size: 15px;
+  font-weight: bold;
+  margin-bottom: -6px;
+}
+.logo-img {
+  width: 40px;
+  margin-left: 10px;
+}
+
+.buttons {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  height: 40px;
+  justify-content: center;
+  border-radius: 6px 0px 0px 6px ;
+  margin-bottom: 0px;
+  width: 100%; 
+  max-width: 300px; 
+  margin-top: 10px; 
+}
+.buttons a {
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  transition: 0.15s;
+  font-weight: bold;
+  color: black;
+  position: relative;
+  margin-left: 10px;
+  text-align: center;
+  margin-right: 10px;
+  margin-bottom: -13px;
+}
+.buttons button:active {
+  background-color: rgb(184, 46, 46, 0.9);
+  color: white;
+  font-weight: bold;
+  border: none;
+  padding: 6px 10px;
+}
+.logo-header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: middle;
+  padding-left: 7px;
+  height: 50px;
+  position: relative;
+  top: 0;
+  padding-right: 10px;
+  left: -9px;  
+}
+}
+@media (max-width: 450px) {
+  .logo-img {
+  width: 40px;
+}
+  .header {
+  display: flex;
+  flex-direction: row;
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 50px;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+}
+.buttons {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 0px;
+  width: 0px;
+  justify-content: center;
+  border-radius: 0px;
+  margin-right: 0px;
+  background-color: rgb(255, 255, 255, 0.2);
+  backdrop-filter: blur(20px);
+  position: absolute;
+  bottom: -100px;
+}
+.logo-header p {
+  margin-left: 0;
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: -2px;
+}
+ .button-tool {
+  display: flex;
+  flex-direction: column;
+  height: 160px;
+  width: 120px;
+  border-radius: 4px;
+  margin-right: 20px;
+  background-color: rgb(255, 255, 255, 0.2);
+  backdrop-filter: blur(20px);
+  position: absolute;
+  bottom: -165px;
+  justify-content: center;
+  align-items: center;
+  padding-bottom: 4px;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+.ham .button-tool a {
+  padding: 0px;
+  margin-left: 0px;
+  margin-top: 8px;
+  border: none;
+  border-radius: 0px;
+  font-size: 16px;
+  transition: 0.15s;
+  font-weight: bold;
+  color: white;
+  width: 50px;
+  height: 100%;
+  text-align: center;
+  text-decoration: none;
+  position: relative;
+}
+.ham .button-tool a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0;
+  height: 3px;
+  background-color: brown;
+  transition: width 0.3s ease;
+}
+.ham .button-tool a:hover::after {
+  width: 100%;
+} 
+.ham .button-tool a.active::after {
+  width: 100%;
+}
+.ham .button-tool a:hover {
+  color: brown;
+}
+
+.buttons a {
+  padding: 0px;
+  margin-left: 0px;
+  margin-top: 12px;
+  border: none;
+  border-radius: 0px;
+  font-size: 0px;
+  transition: 0.15s;
+  background-color: white;
+  font-weight: bold;
+  color: black;
+  box-shadow: 0 2px 8px rgba( 0, 0, 0, 0.2);
+  width: 0%;
+  height: 0%;
+}
+.ham {
+ flex: 2;
+ display: flex;
+ flex-direction: row;
+ position: relative;
+ align-items: center;
+ justify-content: right;
+ width: 100%;
+}
+.ham img {
+  width: 30px;
+  margin-right: 16px;
+  margin-top: 18px;  
+}
+.ham.open .button-tool {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+.logo-header {
+  padding-left: 8px;
+  margin-left: 0px;
+}
+}
